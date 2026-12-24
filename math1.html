@@ -26,69 +26,67 @@
       background-color: #fff;
     }
     a { color: #0000EE; }
+    .nota {
+      font-size: 0.95em;
+      color: #333;
+      border-left: 2px solid #ccc;
+      padding-left: 12px;
+      margin: 16px 0;
+    }
   </style>
 </head>
-  <body>
+<body>
 
   <p><a href="index.html">← Volver al índice</a></p>
 
   <h1>Fórmula para calcular el área de un triángulo equilátero</h1>
-<p>Para calcular el área de un triángulo equilátero se puede utilizar la siguiente fórmula:</p>
+  <p>Para calcular el área de un triángulo equilátero se puede utilizar la siguiente fórmula:</p>
 
-<p>$$A = \frac{\sqrt{3}}{4} l^2$$</p>
+  <p>$$A = \frac{\sqrt{3}}{4} l^2$$</p>
 
-<p>Donde $A$ representa el área y $l$ la longitud de cada lado.</p>
+  <p>Donde $A$ representa el área y $l$ la longitud de cada lado.</p>
 
-<p>Pero, ¿cómo se obtiene esa fórmula?</p>
-<p>Primero traza la altura $h$ en el triángulo; esta divide justo a la mitad la base y se obtienen dos triángulos rectángulos.</p>
-<div style="text-align: center; margin: 25px 0;">
-  <svg width="260" height="220" viewBox="0 0 260 220" xmlns="http://w3.org" style="font-family: 'Times New Roman', Times, serif; font-size: 16px;">
-    <!-- Triángulo equilátero -->
-    <polygon points="130,20 30,193 230,193" fill="none" stroke="#111" stroke-width="1.5"/>
-    
-    <!-- Línea punteada de la altura h -->
-    <line x1="130" y1="20" x2="130" y2="193" stroke="#111" stroke-width="1.2" stroke-dasharray="4,4"/>
-    
-    <!-- Cuadrito de ángulo recto (90 grados) -->
-    <polyline points="130,181 142,181 142,193" fill="none" stroke="#111" stroke-width="1"/>
-    
-    <!-- Pequeña marca vertical en el punto medio de la base -->
-    <line x1="130" y1="189" x2="130" y2="197" stroke="#111" stroke-width="1.2"/>
+  <h2>Demostración</h2>
+  <p>Pero, ¿cómo se obtiene esa fórmula?</p>
+  <p>Primero traza la altura $h$ en el triángulo; esta divide justo a la mitad la base y se obtienen dos triángulos rectángulos.</p>
 
-    <!-- Etiquetas de los lados l -->
-    <text x="68" y="105" font-style="italic" fill="#111">l</text>
-    <text x="186" y="105" font-style="italic" fill="#111">l</text>
-    
-    <!-- Etiqueta de la altura h -->
-    <text x="136" y="115" font-style="italic" fill="#111">h</text>
-    
-    <!-- Etiquetas de la base l/2 -->
-    <text x="72" y="212" fill="#111"><tspan font-style="italic">l</tspan>/2</text>
-    <text x="172" y="212" fill="#111"><tspan font-style="italic">l</tspan>/2</text>
-  </svg>
-</div>
+  <div style="text-align: center; margin: 25px 0;">
+    <svg width="260" height="220" viewBox="0 0 260 220" xmlns="http://w3.org" style="font-family: 'Times New Roman', Times, serif; font-size: 16px;">
+      <polygon points="130,20 30,193 230,193" fill="none" stroke="#111" stroke-width="1.5"/>
+      <line x1="130" y1="20" x2="130" y2="193" stroke="#111" stroke-width="1.2" stroke-dasharray="4,4"/>
+      <polyline points="130,181 142,181 142,193" fill="none" stroke="#111" stroke-width="1"/>
+      <line x1="130" y1="189" x2="130" y2="197" stroke="#111" stroke-width="1.2"/>
+      <text x="68" y="105" font-style="italic" fill="#111">l</text>
+      <text x="186" y="105" font-style="italic" fill="#111">l</text>
+      <text x="136" y="115" font-style="italic" fill="#111">h</text>
+      <text x="72" y="212" fill="#111"><tspan font-style="italic">l</tspan>/2</text>
+      <text x="172" y="212" fill="#111"><tspan font-style="italic">l</tspan>/2</text>
+    </svg>
+  </div>
+
   <p>Aplicando el teorema de Pitágoras tenemos que $l^2 = \left(\frac{l}{2}\right)^2 + h^2$. Despejando $h$ nos queda:</p>
 
-<p>$$
-\begin{aligned}
-h &= \sqrt{ l^2 - \left( \frac{l}{2} \right)^2 } \\
-h &= \sqrt{ l^2 - \frac{l^2}{4} } \\
-h &= \sqrt{ \frac{3}{4}l^2 } \\
-h &= \sqrt{ \frac{3}{4} }\sqrt{l^2} \\
-h &= \frac{\sqrt{3}}{2}l
-\end{aligned}
-$$</p>
+  <p>$$
+  \begin{aligned}
+  h &= \sqrt{ l^2 - \left( \frac{l}{2} \right)^2 } \\
+  h &= \sqrt{ l^2 - \frac{l^2}{4} } \\
+  h &= \sqrt{ \frac{3}{4}l^2 } \\
+  h &= \sqrt{ \frac{3}{4} }\sqrt{l^2} \\
+  h &= \frac{\sqrt{3}}{2}l
+  \end{aligned}
+  $$</p>
 
-<p>Como ya tenemos la altura y la base del triángulo, podemos aplicar la fórmula tradicional $A = \frac{b \cdot h}{2}$:</p>
+  <p class="nota">
+    <em>Nota: Estrictamente hablando, al simplificar la raíz cuadrada se obtiene $\sqrt{l^2} = |l|$. Sin embargo, como $l$ representa la longitud de un lado del triángulo, siempre es una magnitud positiva ($l > 0$), por lo que $|l| = l$.</em>
+  </p>
 
-<p>$$A = \frac{l \cdot \frac{\sqrt{3}}{2}l}{2}$$</p>
+  <p>Como ya tenemos la altura y la base del triángulo, podemos aplicar la fórmula tradicional $A = \frac{b \cdot h}{2}$:</p>
 
-<p>Simplificando, obtenemos finalmente:</p>
+  <p>$$A = \frac{l \cdot \frac{\sqrt{3}}{2}l}{2}$$</p>
 
-<p>$$A = \frac{\sqrt{3}}{4} l^2$$</p>
+  <p>Simplificando, obtenemos finalmente:</p>
 
-  <p style="font-size: 0.95em; color: #333; border-left: 2px solid #ccc; padding-left: 12px; margin: 16px 0;">
-  <em>Nota: Estrictamente hablando, al simplificar la raíz cuadrada se obtiene $\sqrt{l^2} = |l|$. Sin embargo, como $l$ representa la longitud de un lado del triángulo, siempre es una magnitud positiva ($l > 0$), por lo que $|l| = l$.</em>
-</p>
+  <p>$$A = \frac{\sqrt{3}}{4} l^2$$</p>
+
 </body>
 </html>
