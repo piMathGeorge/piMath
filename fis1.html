@@ -2,13 +2,18 @@
 <html lang="es">
 <head>
   <meta charset="UTF-8">
-  <title>Título del Artículo</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fórmula para calcular el área de un triángulo equilátero</title>
   
-  <!-- Librería KaTeX para renderizar fórmulas LaTeX -->
-  <link rel="stylesheet" href="https://jsdelivr.net">
-  <script defer src="https://jsdelivr.net"></script>
-  <script defer src="https://jsdelivr.net" onload="renderMathInElement(document.body, {delimiters: [{left: '$$', right: '$$', display: true}, {left: '$', right: '$', display: false}, {left: '\\(', right: '\\)', display: false}]});"></script>
-
+  <script>
+    window.MathJax = {
+      tex: {
+        inlineMath: [['$', '$'], ['\\(', '\\)']],
+        displayMath: [['$$', '$$'], ['\\[', '\\]']]
+      }
+    };
+  </script>
+  <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
   <style>
     body {
       font-family: "Times New Roman", Times, serif;
